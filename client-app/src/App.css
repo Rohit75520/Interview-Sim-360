@@ -1,0 +1,178 @@
+/* App.css - The "Hackathon Winner" Theme */
+ @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --primary: #0078D4; /* Azure Blue */
+  --primary-hover: #005a9e; /* Darker shade of Azure Blue */
+  --secondary: #7048E8; /* Copilot Purple */
+  --bg-color: #F8FAFC; /* Cool Gray */
+  --surface: #FFFFFF; /* Pure White */
+  --text-dark: #1E293B; /* Slate Dark */
+  --text-gray: #605E5C; /* Keeping existing text-gray */
+  --card-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --danger: #d13438; /* Keeping existing danger */
+  --success: #10B981; /* Growth Green */
+  --warning: #F59E0B; /* Alert Orange */
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-dark);
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* --- Layout Utilities --- */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.header-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: var(--text-dark);
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: var(--text-gray);
+  margin-bottom: 40px;
+}
+
+/* --- The Magic "Card" Class --- */
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px; /* Smooth corners */
+  box-shadow: var(--card-shadow);
+  margin-bottom: 20px;
+  border: 1px solid #e1dfdd;
+  text-align: left; /* Text looks better aligned left in cards */
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px); /* Slight lift on hover */
+}
+
+/* --- Professional Buttons --- */
+.btn {
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  font-size: 1rem;
+  transition: all 0.2s;
+  margin: 0 10px;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-hover);
+}
+
+.btn-outline {
+  background-color: transparent;
+  border: 2px solid var(--text-gray);
+  color: var(--text-gray);
+}
+
+.btn-outline:hover {
+  border-color: var(--text-dark);
+  color: var(--text-dark);
+}
+
+/* --- Specific Styles for Report Page --- */
+.score-green { color: var(--success); font-weight: 700; }
+.score-red { color: var(--danger); font-weight: 700; }
+.score-orange { color: #d83b01; font-weight: 700; }
+
+.report-label {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--text-gray);
+  margin-bottom: 5px;
+  display: block;
+}
+
+.report-value {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+/* --- Session Page Specific Styles --- */
+.session-container {
+  display: flex;
+  height: 100vh;
+}
+
+.session-panel {
+  flex: 1;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.session-panel-left {
+  border-right: 1px solid var(--text-gray);
+}
+
+.webcam-feed {
+  width: 100%;
+  max-width: 640px;
+  height: 480px;
+  background-color: #000;
+  border: 1px solid var(--text-dark);
+  position: relative;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.feedback-section {
+  margin-top: 20px;
+  text-align: center;
+}
+
+progress {
+  width: 80%;
+  height: 20px;
+  -webkit-appearance: none;
+  appearance: none;
+  border: none;
+  border-radius: 10px;
+  background-color: #e0e0e0; /* Light grey for the unfilled part */
+}
+
+/* For Webkit browsers (Chrome, Safari) */
+progress::-webkit-progress-bar {
+  background-color: #e0e0e0;
+  border-radius: 10px;
+}
+
+progress::-webkit-progress-value {
+  background-color: var(--secondary); /* Copilot Purple */
+  border-radius: 10px;
+}
+
+/* For Firefox */
+progress::-moz-progress-bar {
+  background-color: var(--secondary); /* Copilot Purple */
+  border-radius: 10px;
+}
